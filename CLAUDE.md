@@ -15,6 +15,6 @@
 
 ## 브랜치·PR
 
-- 주제 브랜치를 `origin/dev` 에서 → PR `--base dev` → `staging` → `release`(기본 브랜치, Pages 배포) → `main`. PR은 base를 꼭 적습니다
+- 주제 브랜치를 `origin/dev` 에서 → PR `--base dev` → `staging` → `release`(Pages 배포) → `main`. 기본 브랜치는 `dev`(2026-12-15부터)지만 PR은 base를 꼭 적습니다
 - push, PR 열기, 합치기, 배포, GitHub 설정 바꾸기(공개 범위 포함)는 사용자에게 확인한 뒤에. 합치기는 사용자가 따로 말할 때만, merge commit으로
 - 날짜는 UTC `YYYY-MM-DD`, 커밋 메시지 첫 줄도 날짜로 시작

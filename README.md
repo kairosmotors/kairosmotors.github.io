@@ -20,10 +20,10 @@
 
 kairosmotors 공통 규칙을 따릅니다: [git-branch-version-rules-all-repos](https://github.com/kairosmotors/.github-private/blob/release/docs/git-branch-version-rules-all-repos.md) (조직 멤버만 열림)
 
-`feature-`·`fix-`·`docs-` → PR → `dev` → PR → `staging` → PR → `release`(기본 브랜치) → 안정되면 `main`
+`feature-`·`fix-`·`docs-` → PR → `dev` → PR → `staging` → PR → `release` → 안정되면 `main`
 
 이 저장소만 다른 점:
 
 - **결재 라인에 보여 줄 사이트는 `release`에서 올립니다.** GitHub Pages가 저장소마다 사이트를 하나만 주므로 `https://kairosmotors.github.io`는 `release` 내용입니다
 - **시험 환경이 따로 없습니다.** `staging`에서는 빌드·확인만 합니다
-- PR은 기본 브랜치가 `release`라 base를 꼭 적습니다(개발은 `--base dev`)
+- 기본 브랜치는 `dev`(2026-12-15부터)지만 PR은 base를 꼭 적습니다(개발은 `--base dev`)
